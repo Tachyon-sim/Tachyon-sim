@@ -255,84 +255,7 @@ graph TB
 
 <br/>
 
-## 🏢 Ecosystem
-
-```
- PiLoT-Sim Ecosystem
- ═══════════════════════════════════════════════════════════════
-
- ┌─────────────────────┐   ┌─────────────────────┐   ┌─────────────────────┐
- │  📦 pilot-vscode-ide │   │  🔧 PiLoTSim-Generate│   │  🧩 PiLoTSim-Module │
- │                     │   │                     │   │                     │
- │  VSCode Extension   │   │  DSL Code Generator │   │  Simulation Models  │
- │  Plugin Core        │   │  Langium-based      │   │  Hardware Library   │
- │                     │   │                     │   │                     │
- │  ├── Components     │   │  ├── Parser         │   │  ├── ARM Models     │
- │  ├── IDE UI (React) │   │  ├── Transformer    │   │  ├── RISC-V Models  │
- │  └── Backend (Rust) │   │  └── Code Emitter   │   │  └── Peripherals    │
- └─────────────────────┘   └─────────────────────┘   └─────────────────────┘
-
- ┌─────────────────────┐   ┌─────────────────────┐   ┌─────────────────────┐
- │  🏠 pilot-sim-home  │   │  🎮 LogicDrawer     │   │  💎 LiquidUI        │
- │                     │   │                     │   │                     │
- │  Official Website   │   │  Digital Logic Lab  │   │  Glassmorphism UI   │
- │  Company Portal     │   │  Circuit Simulator  │   │  Component Library  │
- └─────────────────────┘   └─────────────────────┘   └─────────────────────┘
-```
-
-<br/>
-
----
-
-<br/>
-
-## 🌟 DSL + AI : The New Way
-
-<table>
-<tr>
-<td width="50%">
-
-### ❌ Traditional (C/C++)
-```c
-// Manual memory maps, complex callbacks...
-// Hundreds of boilerplate lines
-void* mem_base = mmap(NULL, size, ...);
-register_irq_handler(IRQ_UART, uart_cb);
-config_peripheral(UART0, BAUD_115200);
-// ... 200+ more lines of setup
-```
-
-</td>
-<td width="50%">
-
-### ✅ PiLoT-Sim DSL (Scala/Python) `AI POWERED`
-```scala
-val mySoC = SoCGenerator(
-  core       = RISCV64,
-  ai_accel   = true,
-  peripherals = AutoMap(UART, SPI, I2C)
-)
-// ⚡ Auto-generates: RTL, Sim Model, Driver
-```
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Auto_RTL-Generated-10b981?style=flat-square&labelColor=1e293b" />
-  <img src="https://img.shields.io/badge/Auto_Sim_Model-Generated-3b82f6?style=flat-square&labelColor=1e293b" />
-  <img src="https://img.shields.io/badge/Auto_Driver-Generated-a855f7?style=flat-square&labelColor=1e293b" />
-  <img src="https://img.shields.io/badge/Auto_UVM-Generated-f59e0b?style=flat-square&labelColor=1e293b" />
-</p>
-
-<br/>
-
----
-
-<br/>
-
-## 💡 Culture & Vision
+##  Culture & Vision
 
 <table>
 <tr>
@@ -388,8 +311,8 @@ val mySoC = SoCGenerator(
 </p>
 
 <p align="center">
-  <a href="mailto:208550738@qq.com">
-    <img src="https://img.shields.io/badge/📧_Contact-208550738@qq.com-f59e0b?style=for-the-badge&labelColor=0f172a" />
+  <a href="mailto:mail@pilot-sim.cn">
+    <img src="https://img.shields.io/badge/📧_Contact-mail@pilot--sim.cn-f59e0b?style=for-the-badge&labelColor=0f172a" />
   </a>
 </p>
 
