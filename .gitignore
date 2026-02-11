@@ -1,0 +1,19 @@
+# Editor configurations
+.andy-code/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build outputs
+dist/
+build/
+node_modules/
+target/
